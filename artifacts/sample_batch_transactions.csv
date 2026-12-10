@@ -1,0 +1,101 @@
+trans_num,merchant,category,amt,trans_hour,day_of_week,geo_distance_km,city_pop,cardholder_age,gender,tx_count_1h,tx_count_24h,time_since_last_tx_min,amt_to_card_avg_ratio,city,state
+029c91f87a3d895c9bf5120bed1359ee,"fraud_Wiza, Schaden and Stark",misc_pos,7.12,18,1,114.163,32891,26.0,M,0,3,604.93,0.1289,Key West,FL
+9fbd5effe7a2fbb8cee3f4b3bd556101,fraud_Nienow PLC,entertainment,19.1,4,4,115.599,1126,18.0,M,0,0,3428.18,0.3004,Falmouth,MI
+72c4771c2a03808a48ceddc4721bdbed,"fraud_Quitzon, Green and Bashirian",shopping_pos,187.87,16,1,85.686,27020,26.6,M,0,7,125.3,3.2557,Wilmette,IL
+5f2eed93a24105305af61fb4d478058f,fraud_Barrows PLC,shopping_pos,3.67,15,6,76.23,50489,28.8,F,0,14,122.03,0.0421,Issaquah,WA
+d606696aca2c09aab856f15bdad443e1,"fraud_Cronin, Kshlerin and Weber",health_fitness,76.73,19,5,41.232,1507,19.1,M,1,9,40.97,0.7524,Lamberton,MN
+035ae0d3c7dd1a1b3da1a878ba166cf7,fraud_Ernser-Feest,home,87.81,12,6,81.273,35371,24.3,F,0,12,128.47,0.9718,Laramie,WY
+91bedd6f4359ea41686efd9e531a4a58,fraud_Heller PLC,health_fitness,62.69,12,6,107.555,1414,18.0,M,0,1,687.22,1.0086,Pearlington,MS
+0bdb8b74d893191d0eedc58e719798f2,fraud_Pollich LLC,home,83.11,21,3,88.549,18408,18.0,M,0,2,177.08,1.6044,Espanola,NM
+e861ffb0e85d2ea816ca2601ba706d8d,fraud_Pacocha-O'Reilly,grocery_pos,330.54,1,6,40.743,7163,30.8,M,0,6,215.88,6.446,Mounds,OK
+006762441043b69bde40c94ad193b283,fraud_Bashirian Group,shopping_net,1071.82,20,5,59.31,298,18.0,M,0,5,813.25,17.2761,Sea Island,GA
+4125f068cd832b1147ed2e121fd5f976,fraud_Hammes-Beatty,kids_pets,72.99,16,3,43.572,1271,18.0,F,0,3,202.67,1.209,Brownville,NY
+c1f73d1754976216633ea7c2a0e84d61,fraud_Ernser-Lynch,food_dining,64.74,16,6,106.695,27971,28.4,F,1,9,35.4,0.7084,Rock Springs,WY
+1d3e0b8b1b9f75cdf36e51e67ed60f4f,fraud_Jaskolski-Vandervort,misc_net,7.8,4,4,127.542,1078,18.0,F,0,2,201.55,0.123,Lahoma,OK
+0a56ffe6035917bc04278b9c0f454b1d,fraud_Lemke-Gutmann,shopping_net,3.0,15,5,73.577,151815,25.1,M,0,1,919.73,0.0511,Pueblo,CO
+b6380cde6c5c38bc211bf380c3e8773e,fraud_Morissette LLC,entertainment,134.66,12,6,93.149,230,18.0,F,0,8,899.65,1.7741,Deane,KY
+79a908064948d1f69ade88d29b1c0540,"fraud_Goyette, Howell and Collier",shopping_pos,776.84,22,5,64.041,1063,18.0,M,1,8,27.8,11.16,Howells,NE
+8b1002b31f9a30be2c057b9639bc03a8,fraud_Larkin Ltd,kids_pets,108.77,23,6,51.007,413574,18.0,F,0,6,101.05,1.2489,Tulsa,OK
+654b5f06eabcef23e09c0180b11e75a5,fraud_Pouros-Haag,shopping_pos,548.93,14,4,72.542,2121,18.0,F,0,4,200.62,10.4439,Sheffield,MA
+5d21015d8ae57a53c080b6b100e2059f,fraud_Kuhic Inc,grocery_pos,285.27,2,6,69.723,349,33.9,M,0,7,203.43,2.8485,Beaverdam,OH
+fc0e941b8dae6fa725c78a2f40923bb6,fraud_Goldner-Lemke,entertainment,33.6,18,5,82.568,346,36.1,F,1,2,43.87,0.6337,Georgetown,MN
+2101b9a83519cfc66a690c15f3906b6b,fraud_Hills-Witting,shopping_net,14.18,16,2,75.641,5875,20.4,F,0,9,115.35,0.1571,Grandview,TX
+9b867f87520a91b2acab19c36661737d,fraud_Gutmann-Upton,misc_pos,170.95,20,3,50.101,493806,32.4,M,0,6,162.93,2.6458,Birmingham,AL
+fce8a67f40b1c126716ea368109baac6,fraud_Kilback LLC,food_dining,75.86,16,4,95.473,1274,18.0,F,0,2,689.55,1.2112,Corsica,PA
+e2606592ae159aa2e6355a4029aa8599,"fraud_Swaniawski, Nitzsche and Welch",health_fitness,75.66,17,1,80.212,1804,18.0,M,0,0,1609.08,0.8057,Grand Junction,TN
+84d35988f217f3bc3855f9f8aa4efecc,"fraud_Bahringer, Schoen and Corkery",shopping_pos,16.8,14,4,111.729,3255,34.5,F,0,3,302.57,0.1906,Westhampton Beach,NY
+97272aabf06098e3cab4d6f0f01e7cad,fraud_Bednar Group,misc_net,749.36,16,6,91.92,5666,18.0,M,0,3,1014.5,11.4279,Norman Park,GA
+1d6cdaac4b1c6471b37b249d25ad2fdf,"fraud_Yost, Block and Koepp",misc_pos,2.65,11,3,59.867,478,18.0,F,0,1,971.52,0.0447,Cisco,IL
+bbc3c7c0ce420dcb279b76b6f4ce0128,fraud_Stamm-Witting,shopping_net,2.96,18,6,105.663,1526206,27.9,F,1,10,13.43,0.0334,Philadelphia,PA
+26c48fdfa5a375d303964999299bbc53,"fraud_Ruecker, Beer and Collier",shopping_net,999.66,23,5,11.009,298,18.0,M,0,5,64.93,14.5098,Sea Island,GA
+ff088485808de4bb7b16f668ab2ecb73,"fraud_Larkin, Stracke and Greenfelder",entertainment,56.78,1,5,100.302,45303,18.0,F,0,1,1360.47,0.6857,Laguna Hills,CA
+8bbe049019f5e3404c25791a31ee468a,fraud_Spinka-Welch,grocery_net,9.99,1,6,99.8,7163,30.8,M,1,7,32.47,0.1937,Mounds,OK
+396c344eb57e92521070aefc3ca96b03,"fraud_Baumbach, Feeney and Morar",shopping_net,10.54,7,2,52.296,192,18.0,M,0,5,131.07,0.1673,Turner,MT
+bab283c5f7e1147bc14c7fea7fb10982,fraud_Thompson-Gleason,health_fitness,54.87,18,4,107.758,248,18.0,F,0,5,115.28,0.947,Noonan,ND
+3ab4764acd121407ce95585d2ffb3bf6,"fraud_Streich, Hansen and Veum",gas_transport,65.25,6,2,112.398,307,18.0,F,1,2,41.58,1.0315,Coleharbor,ND
+ed3a2c0d61cf4d59c6649c44c08ddba8,fraud_Emmerich-Rau,personal_care,5.7,14,4,84.644,1228,22.8,F,0,3,1175.67,0.0884,Downsville,NY
+33b6b4a1ac2f29b0580c1e7c8e7a1e86,fraud_Huel-Langworth,misc_net,777.68,22,5,95.97,5666,18.0,M,0,4,1180.65,12.1116,Norman Park,GA
+eec9f33fcfa9ff29f866a09fb0a2cba0,fraud_Erdman-Durgan,health_fitness,203.87,12,2,86.759,847,18.0,F,0,2,263.02,2.8206,Stittville,NY
+eeb0af5f0d9e9c714937c2ae4e336d68,fraud_Metz-Boehm,shopping_pos,120.59,6,4,45.923,1504,19.3,M,0,2,757.38,1.2363,New Boston,IL
+2f68dadc79190b9e7e2f3c9010e8f08f,fraud_Rau and Sons,grocery_pos,95.99,0,4,117.745,123,18.0,M,0,1,1035.55,1.0185,Helm,CA
+29dca3fb36dc8da7d465a8d41e32c951,"fraud_Reichert, Huels and Hoppe",shopping_net,1013.48,22,6,80.179,5666,18.0,M,0,4,369.48,15.2911,Norman Park,GA
+ba33c6d038afcaedf6bf95e04ff28b7e,fraud_Heathcote LLC,shopping_net,2.91,21,5,88.493,3224,18.0,M,4,25,26.83,0.0548,Bowdoin,ME
+58064e0519dc1cdbc8a3d68ca595c0c0,fraud_McDermott-Rice,misc_pos,4.63,18,6,114.018,165556,18.0,F,0,13,62.2,0.0956,Alpharetta,GA
+569578feebd3e61570671a3529b4ab1e,"fraud_Nitzsche, Kessler and Wolff",shopping_pos,884.65,23,5,107.375,837792,18.0,F,0,1,1253.27,1.3697,Seattle,WA
+d513c49e5560b5964859f8042630a736,fraud_Kling-Grant,grocery_net,24.69,11,1,108.17,2408,18.0,F,0,5,78.58,0.3329,Edisto Island,SC
+df3ea6b914c9db5ada61e9b87a1ca852,fraud_Gleason and Sons,kids_pets,83.53,14,6,67.16,331,18.0,F,0,15,191.85,1.4089,Holstein,NE
+1515543dc8f9bc81a9f0c17ceee72530,"fraud_Hagenes, Kohler and Hoppe",food_dining,105.42,13,4,108.375,84106,18.0,F,0,5,531.02,1.2283,Meridian,ID
+35d3ebfbcc9894c4543e7d515c3dcb78,fraud_Turner LLC,travel,8.74,21,6,99.546,12486,18.0,F,0,4,285.85,0.1271,Gibsonville,NC
+88e2560af6c51df1123d4d8d0f4a3eca,fraud_Wuckert-Walter,grocery_net,53.52,3,2,105.839,276896,18.0,M,1,8,18.87,1.0436,Reno,NV
+d491a9f0112d32f89a208b09fa663d4e,"fraud_Greenholt, O'Hara and Balistreri",shopping_net,142.48,14,3,101.418,2906700,29.4,F,0,4,62.43,1.5762,Houston,TX
+4ca95649f0b77ed7c174fbd93dc5b01c,fraud_Welch Inc,misc_net,757.87,2,6,100.82,7163,30.8,M,0,8,61.7,14.707,Mounds,OK
+0824ae298be0dbb85007547d8c7ff808,"fraud_Gottlieb, Considine and Schultz",shopping_net,4.66,3,2,92.585,1426,18.0,M,0,1,284.68,0.0811,Princeton,IA
+a9058d058038e36e2aa00e46cc055e7e,"fraud_Kuhic, Bins and Pfeffer",shopping_net,1067.1,22,5,85.023,298,18.0,M,0,6,99.58,16.2746,Sea Island,GA
+5fa7852fb4a19e5668a1d9f1d4a57f80,"fraud_Altenwerth, Cartwright and Koss",shopping_net,1057.22,22,6,73.427,5666,18.0,M,1,5,15.15,15.7192,Norman Park,GA
+ff82d4d80a9891be610840518f14f1cd,"fraud_Reichert, Rowe and Mraz",shopping_net,7.47,18,6,84.441,2836,27.2,M,0,4,353.82,0.1137,Zavalla,TX
+112cc0b676fde3eae9d48499b28f6e4c,"fraud_Rippin, Kub and Mann",misc_net,629.78,23,5,65.503,5666,18.0,M,2,5,11.48,9.6906,Norman Park,GA
+c4c0094d992e3575e6a3568edc021da2,fraud_Rau and Sons,grocery_pos,89.66,8,5,74.798,156391,18.0,F,0,1,1354.48,1.3565,Cape Coral,FL
+b4ac975ac534d37c401d54b3ccd86174,fraud_Zboncak LLC,food_dining,103.55,23,5,72.598,5666,18.0,M,1,5,3.68,1.5943,Norman Park,GA
+456493d2c7ff8bde69b82dae4fd7b757,fraud_Roob-Okuneva,health_fitness,76.81,18,2,101.519,964,18.0,M,0,2,63.32,0.7513,Meadville,MO
+cae702987be38b235e59684ba4e0adc6,fraud_Rutherford-Mertz,grocery_pos,91.9,4,2,108.581,47211,18.0,M,0,0,3925.07,1.0567,South Richmond Hill,NY
+d00ee0afc68df82b071a6e0583eee716,fraud_Fisher Inc,shopping_net,191.52,7,3,24.965,1087,18.0,M,1,3,51.18,3.1141,Minnesota Lake,MN
+52ae0b61158327a7078f6480c0ba3e67,fraud_Friesen-D'Amore,gas_transport,55.9,0,4,66.055,73,18.0,F,0,3,507.7,0.7106,Westerville,NE
+ba82715b6245952d32048c27755ef2c7,fraud_Kling Inc,gas_transport,67.31,4,0,122.462,824,27.3,F,1,10,40.93,1.2513,Jordanville,NY
+a1cd183604c2d8467b59f8e57253e308,fraud_Ankunding LLC,shopping_net,2.12,20,5,105.678,3224,18.0,M,1,21,40.0,0.0399,Bowdoin,ME
+e16c5fbe0450d16147cf621d2ff870bb,fraud_Greenholt Ltd,health_fitness,14.54,18,3,108.399,4198,18.0,F,1,3,42.7,0.2176,University,MS
+295ad00b6066bf48b9c12dc72beda0ea,"fraud_Schiller, Blanda and Johnson",home,4.67,13,0,72.434,310,34.2,F,0,4,330.33,0.0881,Kirtland Afb,NM
+61cbba2e72640108708bf5e0081c29b7,fraud_Bashirian Group,shopping_net,436.4,0,2,121.454,12486,18.0,F,0,3,582.73,6.3477,Gibsonville,NC
+220c7688c76200a90dcd8879ed9ea664,"fraud_Schaefer, Maggio and Daugherty",gas_transport,59.97,1,4,30.136,3684,31.0,F,0,7,104.28,0.691,Burbank,WA
+988ecf4c9fd281322bfa21ecaa60d238,fraud_Kassulke PLC,shopping_net,5.22,0,1,27.238,365,18.0,M,0,1,474.7,0.0704,Cass,WV
+fed22fde1a5fafd1b60eace41c48cd6b,fraud_Hirthe-Beier,health_fitness,65.18,12,5,92.097,1512,18.0,M,0,13,147.3,0.9877,Murrayville,IL
+0243cbd02ad209d5d75b45a5d566f5e3,"fraud_Bernier, Volkman and Hoeger",misc_net,4.44,10,4,27.019,1443,18.0,F,0,1,1392.1,0.0711,Norwich,OH
+7812ab3745b72b25c881bcba2d94d08a,"fraud_Metz, Russel and Metz",kids_pets,66.65,18,6,107.377,18128,22.3,F,0,5,75.57,0.7595,Roma,TX
+24cbaafdeb1c2d2659469f544b714d97,"fraud_Bernhard, Grant and Langworth",shopping_pos,34.07,11,3,78.31,397,18.0,M,0,4,784.6,0.5468,Big Indian,NY
+b489ee30d2aef469df68b315aebd6f6c,fraud_Morissette PLC,shopping_pos,4.42,16,5,86.359,3104,31.7,F,0,9,244.8,0.0497,Baroda,MI
+d7e2072d8ed5257599c0f9730d71cc19,fraud_Howe Ltd,misc_pos,2.93,0,0,90.075,43,18.0,F,0,4,298.75,0.0479,Ratcliff,TX
+644e4b56a6cc84ccb6ac6148078bda10,fraud_Jast Ltd,shopping_net,9.4,18,3,101.476,1689,18.0,F,0,0,2754.73,0.1399,Burrton,KS
+4d80fd3d5673c88f80087b3bf7bd179f,fraud_Reilly LLC,home,4.97,19,5,43.021,118,18.0,F,0,13,182.18,0.0806,Kirby,OH
+d34d719dca485ede3ad84694df8770cc,fraud_Swift PLC,kids_pets,58.03,19,6,91.467,1368,18.0,F,1,6,17.72,0.7896,Center Tuftonboro,NH
+6b3630ade2d9671a491f8afcd147447f,"fraud_Haley, Jewess and Bechtelar",shopping_pos,40.96,16,6,5.118,35439,27.7,M,1,10,5.85,0.7099,Arnold,MO
+e9b753d8d80ac3bfbe2f6be247288b54,fraud_Jast and Sons,food_dining,93.07,20,2,73.629,324,36.7,F,0,1,814.72,1.5782,Logan,IL
+49492001d1996d15fa416e66e0c5d478,"fraud_Hayes, Marquardt and Dibbert",misc_net,88.79,6,2,47.186,324,36.5,F,0,1,389.98,1.518,Logan,IL
+b8274123cb826a522d23a6c03994dbfc,fraud_Bernier and Sons,kids_pets,52.16,13,6,71.086,1504,19.3,M,1,2,43.95,0.5331,New Boston,IL
+5967b6e9951dfe045d76b5142b78b37a,fraud_Yost-Rogahn,personal_care,46.84,12,5,37.945,92985,18.0,F,0,0,1650.37,0.6448,Mansfield,OH
+00bf8eede92b815fde916451ccaec25a,fraud_Botsford and Sons,home,35.63,14,6,12.156,2376,18.0,F,1,10,9.53,0.6223,Plymouth,CT
+4204d369869c210afeee8d710d716286,"fraud_Greenholt, Jacobi and Gleason",gas_transport,38.52,4,6,96.646,372,18.0,F,0,8,175.55,0.6214,Elberta,MI
+94439dba14b845faa1419cff264bb2a8,"fraud_Feil, Hilpert and Koss",food_dining,110.54,20,5,121.666,298,18.0,M,1,6,15.73,1.6898,Sea Island,GA
+f463f05c42158546d4efae4fa9bb1a8d,fraud_Bartoletti and Sons,personal_care,125.87,21,3,120.83,12747,25.7,F,1,1,25.62,1.2901,Pecos,TX
+b82712f4ab7f2183dfdea6add6933d82,"fraud_Runolfsdottir, Mueller and Hand",entertainment,8.56,23,5,75.162,350,18.0,F,0,2,267.08,0.1483,Central,IN
+d92bb0b9aa3a1b633959631e40422241,"fraud_Gottlieb, Considine and Schultz",shopping_net,924.55,22,5,105.05,1063,18.0,M,0,7,1165.7,13.4562,Howells,NE
+eb242931faa22a0a176d575731b4494d,fraud_Spencer PLC,entertainment,1.34,16,6,124.717,3688,18.0,M,0,2,205.47,0.0227,Morrisdale,PA
+fcc3cd80df44ff042ffeb68601ffb0dd,fraud_Huels-Hahn,gas_transport,82.78,9,5,101.57,181438,18.0,F,0,3,305.98,1.2108,Port Saint Lucie,FL
+555a19f8c566459a2b9047cfb9efbd3e,"fraud_Kuhic, Bins and Pfeffer",shopping_net,6.8,21,2,108.28,1228,21.9,F,0,1,379.85,0.1393,Oolitic,IN
+e8b6821b68fc6095338d11ef9eb84298,fraud_Haley Group,misc_pos,8.76,0,1,72.374,4533,18.0,M,0,2,154.93,0.123,Emporium,PA
+dda084116cd11da950a834a826f0a1ab,fraud_Haag-Blanda,food_dining,8.85,21,4,102.745,836,31.3,F,0,6,98.25,0.1614,Thomas,WV
+289060c1bdb07036adef42719d2695f7,fraud_Bartoletti-Wunsch,gas_transport,49.3,5,4,19.415,3224,18.0,M,0,2,331.63,0.9172,Bowdoin,ME
+c357b47d530a5a69f9f7a8d79a3348e3,"fraud_Lind, Huel and McClure",gas_transport,68.67,3,2,70.826,4720,35.6,F,0,1,1080.58,0.7428,Preston,CT
+551c7ca0c623e9ff384125cadb8ab1d5,"fraud_Kling, Howe and Schneider",home,16.07,14,6,83.137,3263,18.0,M,0,3,308.57,0.2291,Pewee Valley,KY
+fb7e71d9305878b184bc8b708bb31f19,fraud_Turner and Sons,shopping_pos,4.07,23,2,28.497,1789,30.8,F,0,7,126.3,0.0721,Sutherland,NE
+87b0360e4154dab0f5c7708c37df8cfd,"fraud_Rippin, Kub and Mann",misc_net,857.49,14,6,76.893,349,33.9,M,0,4,679.33,8.5375,Beaverdam,OH
+af9109d0782fcabb008b4283fa67d152,fraud_Hammes-Beatty,kids_pets,48.16,21,4,49.233,177,18.0,M,0,4,160.25,0.5049,Mount Saint Joseph,OH
+b1d2533f51f4e2f23c916405ffb3ba99,fraud_Kerluke PLC,misc_net,6.63,8,6,84.15,409656,27.0,M,0,6,167.12,0.1146,Wichita,KS

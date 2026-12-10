@@ -1,0 +1,417 @@
+{
+  "model_name": "XGBoost",
+  "trained_at": "2026-12-05T06:54:44+00:00",
+  "dataset_source": "Kaggle Sparkov Credit Card Transactions (kartik2112/fraud-detection)",
+  "threshold": 0.9409,
+  "review_threshold": 0.3,
+  "block_threshold": 0.9409,
+  "dataset_stats": {
+    "train_rows": 786431,
+    "test_rows": 262144,
+    "total_rows": 1048575,
+    "train_fraud_rate_pct": 0.589,
+    "test_fraud_rate_pct": 0.523,
+    "categories": [
+      "entertainment",
+      "food_dining",
+      "gas_transport",
+      "grocery_net",
+      "grocery_pos",
+      "health_fitness",
+      "home",
+      "kids_pets",
+      "misc_net",
+      "misc_pos",
+      "personal_care",
+      "shopping_net",
+      "shopping_pos",
+      "travel"
+    ]
+  },
+  "test_metrics": {
+    "roc_auc": 0.9987,
+    "pr_auc": 0.9165,
+    "precision": 0.8649,
+    "recall": 0.8365,
+    "f1": 0.8505,
+    "false_positive_rate": 0.00069,
+    "confusion_matrix": {
+      "tn": 260595,
+      "fp": 179,
+      "fn": 224,
+      "tp": 1146
+    }
+  },
+  "comparison_table": [
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.9985,
+      "pr_auc": 0.9256,
+      "precision": 0.9018,
+      "recall": 0.8452,
+      "f1": 0.8726,
+      "tuned_threshold": 0.9409
+    },
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.9973,
+      "pr_auc": 0.8835,
+      "precision": 0.8626,
+      "recall": 0.7608,
+      "f1": 0.8085,
+      "tuned_threshold": 0.8872
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.9627,
+      "pr_auc": 0.2522,
+      "precision": 0.3239,
+      "recall": 0.6807,
+      "f1": 0.4389,
+      "tuned_threshold": 0.8996
+    }
+  ],
+  "global_feature_importance": [
+    {
+      "feature": "category",
+      "label": "Merchant Category",
+      "importance": 0.5339
+    },
+    {
+      "feature": "amt",
+      "label": "Transaction Amount ($)",
+      "importance": 0.175
+    },
+    {
+      "feature": "amt_log",
+      "label": "Log Transaction Amount",
+      "importance": 0.1205
+    },
+    {
+      "feature": "is_night",
+      "label": "Late-Night Window (00:00-05:59)",
+      "importance": 0.0366
+    },
+    {
+      "feature": "trans_hour",
+      "label": "Hour of Day (0-23)",
+      "importance": 0.036
+    },
+    {
+      "feature": "amt_to_cat_avg_ratio",
+      "label": "Amount vs. Category Average",
+      "importance": 0.0359
+    },
+    {
+      "feature": "tx_count_1h",
+      "label": "1-Hour Card Velocity",
+      "importance": 0.0124
+    },
+    {
+      "feature": "amt_to_card_avg_ratio",
+      "label": "Amount vs. Cardholder Average",
+      "importance": 0.011
+    },
+    {
+      "feature": "time_since_last_tx_min",
+      "label": "Minutes Since Prior Transaction",
+      "importance": 0.0084
+    },
+    {
+      "feature": "gender",
+      "label": "Cardholder Gender",
+      "importance": 0.0082
+    },
+    {
+      "feature": "tx_count_24h",
+      "label": "24-Hour Card Velocity",
+      "importance": 0.0064
+    },
+    {
+      "feature": "city_pop_log",
+      "label": "City Population (Log Scale)",
+      "importance": 0.0046
+    },
+    {
+      "feature": "cardholder_age",
+      "label": "Cardholder Age",
+      "importance": 0.0042
+    },
+    {
+      "feature": "day_of_week",
+      "label": "Day of Week",
+      "importance": 0.0028
+    },
+    {
+      "feature": "geo_distance_km",
+      "label": "Cardholder-to-Merchant Distance (km)",
+      "importance": 0.0025
+    },
+    {
+      "feature": "is_weekend",
+      "label": "Weekend Flag",
+      "importance": 0.0017
+    }
+  ],
+  "threshold_curve": [
+    {
+      "threshold": 0.05,
+      "precision": 0.1517,
+      "recall": 0.9934,
+      "f1": 0.2632,
+      "flagged_rate": 0.03422
+    },
+    {
+      "threshold": 0.075,
+      "precision": 0.186,
+      "recall": 0.9927,
+      "f1": 0.3133,
+      "flagged_rate": 0.02789
+    },
+    {
+      "threshold": 0.1,
+      "precision": 0.2168,
+      "recall": 0.9869,
+      "f1": 0.3555,
+      "flagged_rate": 0.02379
+    },
+    {
+      "threshold": 0.125,
+      "precision": 0.2407,
+      "recall": 0.9825,
+      "f1": 0.3866,
+      "flagged_rate": 0.02134
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.2619,
+      "recall": 0.9774,
+      "f1": 0.4131,
+      "flagged_rate": 0.0195
+    },
+    {
+      "threshold": 0.175,
+      "precision": 0.2815,
+      "recall": 0.9745,
+      "f1": 0.4368,
+      "flagged_rate": 0.01809
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.3009,
+      "recall": 0.9737,
+      "f1": 0.4597,
+      "flagged_rate": 0.01691
+    },
+    {
+      "threshold": 0.225,
+      "precision": 0.32,
+      "recall": 0.973,
+      "f1": 0.4817,
+      "flagged_rate": 0.01589
+    },
+    {
+      "threshold": 0.25,
+      "precision": 0.3353,
+      "recall": 0.9723,
+      "f1": 0.4987,
+      "flagged_rate": 0.01515
+    },
+    {
+      "threshold": 0.275,
+      "precision": 0.3502,
+      "recall": 0.9701,
+      "f1": 0.5146,
+      "flagged_rate": 0.01448
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.3678,
+      "recall": 0.9679,
+      "f1": 0.5331,
+      "flagged_rate": 0.01375
+    },
+    {
+      "threshold": 0.325,
+      "precision": 0.3821,
+      "recall": 0.9664,
+      "f1": 0.5477,
+      "flagged_rate": 0.01322
+    },
+    {
+      "threshold": 0.35,
+      "precision": 0.3976,
+      "recall": 0.965,
+      "f1": 0.5632,
+      "flagged_rate": 0.01268
+    },
+    {
+      "threshold": 0.375,
+      "precision": 0.4125,
+      "recall": 0.9613,
+      "f1": 0.5773,
+      "flagged_rate": 0.01218
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.4268,
+      "recall": 0.9591,
+      "f1": 0.5907,
+      "flagged_rate": 0.01175
+    },
+    {
+      "threshold": 0.425,
+      "precision": 0.4384,
+      "recall": 0.9591,
+      "f1": 0.6018,
+      "flagged_rate": 0.01143
+    },
+    {
+      "threshold": 0.45,
+      "precision": 0.452,
+      "recall": 0.9562,
+      "f1": 0.6139,
+      "flagged_rate": 0.01105
+    },
+    {
+      "threshold": 0.475,
+      "precision": 0.4651,
+      "recall": 0.9533,
+      "f1": 0.6252,
+      "flagged_rate": 0.01071
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.4792,
+      "recall": 0.9489,
+      "f1": 0.6368,
+      "flagged_rate": 0.01035
+    },
+    {
+      "threshold": 0.525,
+      "precision": 0.492,
+      "recall": 0.9482,
+      "f1": 0.6479,
+      "flagged_rate": 0.01007
+    },
+    {
+      "threshold": 0.55,
+      "precision": 0.509,
+      "recall": 0.9467,
+      "f1": 0.6621,
+      "flagged_rate": 0.00972
+    },
+    {
+      "threshold": 0.575,
+      "precision": 0.5205,
+      "recall": 0.9431,
+      "f1": 0.6708,
+      "flagged_rate": 0.00947
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.5368,
+      "recall": 0.9416,
+      "f1": 0.6838,
+      "flagged_rate": 0.00917
+    },
+    {
+      "threshold": 0.625,
+      "precision": 0.5559,
+      "recall": 0.9401,
+      "f1": 0.6987,
+      "flagged_rate": 0.00884
+    },
+    {
+      "threshold": 0.65,
+      "precision": 0.5726,
+      "recall": 0.9321,
+      "f1": 0.7094,
+      "flagged_rate": 0.00851
+    },
+    {
+      "threshold": 0.675,
+      "precision": 0.592,
+      "recall": 0.9255,
+      "f1": 0.7221,
+      "flagged_rate": 0.00817
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.6068,
+      "recall": 0.9204,
+      "f1": 0.7314,
+      "flagged_rate": 0.00793
+    },
+    {
+      "threshold": 0.725,
+      "precision": 0.6274,
+      "recall": 0.9168,
+      "f1": 0.745,
+      "flagged_rate": 0.00764
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.6475,
+      "recall": 0.9131,
+      "f1": 0.7577,
+      "flagged_rate": 0.00737
+    },
+    {
+      "threshold": 0.775,
+      "precision": 0.6599,
+      "recall": 0.908,
+      "f1": 0.7644,
+      "flagged_rate": 0.00719
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.6819,
+      "recall": 0.9015,
+      "f1": 0.7765,
+      "flagged_rate": 0.00691
+    },
+    {
+      "threshold": 0.825,
+      "precision": 0.7054,
+      "recall": 0.8949,
+      "f1": 0.7889,
+      "flagged_rate": 0.00663
+    },
+    {
+      "threshold": 0.85,
+      "precision": 0.7329,
+      "recall": 0.8832,
+      "f1": 0.8011,
+      "flagged_rate": 0.0063
+    },
+    {
+      "threshold": 0.875,
+      "precision": 0.7594,
+      "recall": 0.873,
+      "f1": 0.8122,
+      "flagged_rate": 0.00601
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.7965,
+      "recall": 0.8599,
+      "f1": 0.827,
+      "flagged_rate": 0.00564
+    },
+    {
+      "threshold": 0.925,
+      "precision": 0.8396,
+      "recall": 0.8482,
+      "f1": 0.8439,
+      "flagged_rate": 0.00528
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.877,
+      "recall": 0.8226,
+      "f1": 0.849,
+      "flagged_rate": 0.0049
+    }
+  ]
+}
